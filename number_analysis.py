@@ -7,6 +7,7 @@ loop to print all even numbers up to the user's number. Use a while loop to
 sum the digits of the number.
 File Name: number_analysis.py
 '''
+import utils.session
 num=int(input("Enter the number: "))
 num=num%2
 if num==0:
